@@ -4,9 +4,9 @@
   "description": "Backend Project with TypeScript, Express, Mongoose, CORS, dotenv",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "dev": "nodemon --watch src --exec ts-node src/server.ts"
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && nodemon --watch src --exec ts-node src/server.ts"
   },
   "keywords": [],
   "author": "Your Name",
@@ -19,6 +19,7 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.19.0",
+    "node-fetch": "^3.3.2",
     "zod": "^4.1.11"
   },
   "devDependencies": {
